@@ -19,6 +19,6 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'success', message: 'RAJ BETTA CLUB Backend is running perfectly!' });
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 Server running at http://localhost:${PORT}`);
 });
