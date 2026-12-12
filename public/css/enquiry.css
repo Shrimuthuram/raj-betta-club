@@ -1,0 +1,119 @@
+/* public/css/enquiry.css */
+.enquiry-container {
+  max-width: 800px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.enquiry-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.enquiry-header h1 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.enquiry-header p {
+  color: var(--text-muted);
+}
+
+/* Form Layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input, select, textarea {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: var(--dark-bg);
+  color: var(--text-main);
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary);
+}
+
+input:read-only {
+  background-color: #1a2235;
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* Honeypot field (hidden from humans) */
+.hp-field {
+  display: none !important;
+}
+
+/* Success Screen (Hidden by default) */
+#success-screen {
+  display: none;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.success-icon {
+  font-size: 4rem;
+  color: #4CAF50;
+  margin-bottom: 1rem;
+}
+
+.whatsapp-btn {
+  background-color: #25D366; /* WhatsApp Green */
+  color: white;
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+  margin-top: 1.5rem;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.whatsapp-btn:hover {
+  background-color: #128C7E;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-group.full-width {
+    grid-column: span 1;
+  }
+}
+/* Add to bottom of enquiry.css */
+.form-section-title {
+  color: var(--primary);
+  margin: 2rem 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 1.1rem;
+}

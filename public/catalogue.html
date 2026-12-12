@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Betta Configurator | RAJ BETTA CLUB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogue.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">RAJ <span>BETTA</span> CLUB</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html" class="active">Betta Fish</a>
+      <a href="food.html">Food</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="custom-order.html">Custom Order</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="admin/login.html" class="btn btn-outline">Admin Login</a>
+  </nav>
+
+  <div class="configurator-container">
+    
+    <!-- TOP PREVIEW (The Fish Image) -->
+    <div class="preview-panel">
+      <div class="preview-header">
+        <h3 id="preview-title">Custom Betta</h3>
+        <p id="preview-desc">Select variety and colour</p>
+      </div>
+      <img id="preview-image" src="assets/images/all-betta-fish.jpg" alt="Betta Fish Preview">
+    </div>
+
+    <!-- MIDDLE SECTION (The Chips) -->
+    <div class="selection-panel">
+      
+      <!-- Category 1: Varieties (12 Types) -->
+      <div class="category-group">
+        <div class="category-header">
+          <h4>Betta varieties</h4>
+          <span id="count-breeds" class="count-text">0 selected</span>
+        </div>
+        <div class="chip-container" id="breed-chips">
+          <!-- JavaScript will inject chips here -->
+        </div>
+      </div>
+
+      <!-- Category 2: Colours (12 Types) -->
+      <div class="category-group">
+        <div class="category-header">
+          <h4>Colour & Patterns</h4>
+          <span id="count-colours" class="count-text">0 selected</span>
+        </div>
+        <div class="chip-container" id="colour-chips">
+          <!-- JavaScript will inject chips here -->
+        </div>
+      </div>
+
+    </div>
+    <!-- BOTTOM SUMMARY -->
+    <div class="summary-panel">
+      <div class="summary-header">
+        <h4>Your Selection (<span id="total-selected">0</span> items)</h4>
+        <button id="reset-btn" class="reset-btn">Reset selection</button>
+      </div>
+      <div class="summary-chips" id="summary-list">
+        <span style="color: var(--text-muted); font-size: 0.9rem;">No items selected yet.</span>
+      </div>
+      <!-- NEW BUTTON -->
+      <button id="add-config-to-cart-btn" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem; display: none;">
+        Add Selected to Cart
+      </button>
+    </div>
+    
+    
+
+  </div>
+
+  <script src="js/catalogue.js"></script>
+</body>
+</html>

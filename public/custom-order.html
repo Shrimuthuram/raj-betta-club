@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Order | RAJ BETTA CLUB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/enquiry.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">RAJ <span>BETTA</span> CLUB</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Betta Fish</a>
+      <a href="food.html">Food</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="custom-order.html" class="active">Custom Order</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="admin/login.html" class="btn btn-outline">Admin Login</a>
+  </nav>
+
+  <div class="enquiry-container">
+    
+    <div id="form-screen">
+      <div class="enquiry-header">
+        <h1>Custom Order Form</h1>
+        <p>Tell us exactly what you need. We will contact you on WhatsApp to confirm availability and total price.</p>
+      </div>
+
+      <form id="custom-order-form">
+        
+        <!-- SECTION 1: FISH -->
+        <h3 class="form-section-title">1. Betta Fish Details</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Fish Gender</label>
+            <select id="fish_gender">
+              <option value="None">None (Don't want fish)</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Pair">Pair (Male & Female)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>How many Fish?</label>
+            <input type="number" id="fish_qty" value="0" min="0" step="1" inputmode="numeric">
+          </div>
+          <div class="form-group full-width">
+            <label>Fish Type / Breed (If unsure, type "Surprise me")</label>
+            <input type="text" id="fish_breed" placeholder="e.g., Halfmoon, Crowntail, Plakat...">
+          </div>
+          <div class="form-group full-width">
+            <label>Fish Colour Preference</label>
+            <input type="text" id="fish_colour" placeholder="e.g., Koi, Blue, Red, Any...">
+          </div>
+        </div>
+
+        <!-- SECTION 2: FOOD -->
+        <h3 class="form-section-title">2. Food Details</h3>
+        <div class="form-grid">
+          <div class="form-group full-width">
+            <label>Food Name / Brand (Leave blank if not needed)</label>
+            <input type="text" id="food_name" placeholder="e.g., Hikari Bio-Gold, Bloodworms...">
+          </div>
+          <div class="form-group">
+            <label>Food Quantity</label>
+            <input type="number" id="food_qty" value="0" min="0" step="1" inputmode="numeric">
+          </div>
+        </div>
+
+        <!-- SECTION 3: MEDICINE -->
+        <h3 class="form-section-title">3. Medicine Details</h3>
+        <div class="form-grid">
+          <div class="form-group full-width">
+            <label>Medicine Name (Leave blank if not needed)</label>
+            <input type="text" id="medicine_name" placeholder="e.g., API Bettafix, Methylene Blue...">
+          </div>
+          <div class="form-group">
+            <label>Medicine Quantity</label>
+            <input type="number" id="medicine_qty" value="0" min="0" step="1" inputmode="numeric">
+          </div>
+        </div>
+
+        <!-- SECTION 4: PERSONAL DETAILS -->
+        <h3 class="form-section-title">4. Your Details</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="customer_name" required>
+          </div>
+          <div class="form-group">
+            <label>WhatsApp Number *</label>
+            <input type="tel" id="phone" required>
+          </div>
+          <div class="form-group full-width">
+            <label>Email Address *</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group full-width">
+            <label>Full Delivery Address *</label>
+            <textarea id="address" rows="2" required></textarea>
+          </div>
+          <div class="form-group">
+            <label>City *</label>
+            <input type="text" id="city" required>
+          </div>
+          <div class="form-group">
+            <label>State *</label>
+            <input type="text" id="state" required>
+          </div>
+        </div>
+
+        <!-- SECTION 5: PAYMENT -->
+        <h3 class="form-section-title">5. Payment & Final Details</h3>
+        <div class="form-grid">
+          <div class="form-group full-width">
+            <label>Preferred Payment Method *</label>
+            <select id="payment_method" required>
+              <option value="UPI / GPay / PhonePe (On Confirmation)">UPI / GPay / PhonePe (On Confirmation)</option>
+              <option value="Bank Transfer">Bank Transfer</option>
+              <option value="Cash on Delivery">Cash on Delivery (If applicable)</option>
+            </select>
+            <small style="color: var(--text-muted); margin-top: 5px; display: block;">We do not take advance payments until you approve the actual fish video.</small>
+          </div>
+          <div class="form-group full-width">
+            <label>Additional Instructions</label>
+            <textarea id="message" rows="2" placeholder="Any special requests?"></textarea>
+          </div>
+        </div>
+
+        <!-- SPAM PROTECTION -->
+        <div style="display: none;">
+          <input type="text" id="website">
+        </div>
+
+        <div style="margin-top: 2rem;">
+          <label style="display: flex; align-items: center; gap: 10px; font-weight: normal; cursor: pointer;">
+            <input type="checkbox" id="consent" required>
+            <span>I consent to RAJ BETTA CLUB contacting me on WhatsApp to confirm my custom order.</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem; font-size: 1.1rem;" id="submit-btn">
+          Submit Custom Order
+        </button>
+      </form>
+    </div>
+
+    <!-- SUCCESS SCREEN -->
+    <div id="success-screen" style="display: none; text-align: center; padding: 3rem 1rem;">
+      <div class="success-icon" style="color: #2ecc71; font-size: 4rem; margin-bottom: 1rem;">✓</div>
+      <h2>Order Enquiry Submitted!</h2>
+      <p style="margin: 1rem 0; color: var(--text-muted);">
+        Your Enquiry ID is: <strong id="display-enquiry-id" style="color: #fff;"></strong>
+      </p>
+      <p id="sheet-sync-notice" role="status" style="display: none; color: #f0ad4e; margin: 1rem 0;">
+        Your order was saved, but Google Sheets could not be updated. Please contact us with your enquiry ID.
+      </p>
+      <p>Click below to send this order to us on WhatsApp. We will verify stock and share photos/videos.</p>
+      <a href="#" id="whatsapp-link" class="btn-whatsapp-large" target="_blank">
+        Confirm on WhatsApp
+      </a>
+    </div>
+
+  </div>
+  <div class="nav-links">
+  <a href="index.html">Home</a>
+  <a href="catalogue.html">Betta Fish</a>
+  <a href="food.html">Food</a>
+  <a href="medicine.html">Medicine</a>
+  <a href="custom-order.html" style="color: var(--primary); font-weight: bold;">Custom Order</a> <!-- NEW LINK -->
+  <a href="contact.html">Contact</a>
+</div>
+
+  <script src="js/custom-order.js"></script>
+</body>
+</html>

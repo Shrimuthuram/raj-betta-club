@@ -1,0 +1,259 @@
+/* public/css/catalogue.css */
+.configurator-container {
+  max-width: 900px;
+  margin: 3rem auto;
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* TOP PREVIEW */
+.preview-panel {
+  background: linear-gradient(to bottom, #0b1325, #111c35);
+  padding: 2rem;
+  position: relative;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.preview-header {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  backdrop-filter: blur(5px);
+  z-index: 10;
+}
+
+.preview-header h3 { color: #fff; margin: 0; font-size: 1.2rem; }
+.preview-header p { color: #a0aec0; margin: 0; font-size: 0.85rem; }
+
+/* THE IMAGE SIZE FIX */
+#preview-image {
+  height: 400px; /* INCREASED FROM 250px */
+  object-fit: contain;
+  margin-top: 2rem;
+  transition: opacity 0.3s ease;
+  border-radius: 12px; 
+}
+
+/* SELECTION PANEL */
+.selection-panel {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.category-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.category-header h4 {
+  color: var(--text-main);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.count-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* CHIPS */
+.chip-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  border: 1px solid var(--border-color);
+  background-color: var(--dark-bg);
+  color: var(--text-main);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.chip:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+/* THE ACTIVE STATE */
+.chip.active {
+  background-color: #bce4ff;
+  color: #0b1325;
+  border-color: #bce4ff;
+  font-weight: 600;
+}
+
+/* The colored dots inside the chips */
+.chip-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* BOTTOM SUMMARY */
+.summary-panel {
+  background-color: #161f32;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.summary-header h4 { color: var(--text-main); font-size: 1rem; }
+.reset-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.reset-btn:hover { color: var(--accent); }
+
+.summary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.summary-chip {
+  background-color: #e2e8f0;
+  color: #1a202c;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .configurator-container { margin: 1rem; border-radius: 8px; }
+  .preview-header { position: relative; top: 0; left: 0; margin-bottom: 1rem; text-align: center; }
+  #preview-image { height: 300px; } /* Smaller height on mobile */
+}
+/* Find this in catalogue.css and make sure it looks like this */
+.card-img {
+  width: 100%;
+  height: 200px; /* This forces the image to be a compact 200px height */
+  object-fit: cover; /* This crops the image beautifully to fit the box without stretching */
+  background-color: #000;
+  border-bottom: 1px solid var(--border-color);
+}
+/* public/css/catalogue.css */
+
+/* Page Layout */
+.catalogue-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.products-section {
+  width: 100%;
+}
+
+/* THE GRID (Fixes the vertical stacking) */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* Product Cards */
+.card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Makes all cards in a row equal height */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border-color: var(--primary);
+}
+
+/* THE IMAGE FIX (Forces it to be compact) */
+.card-img {
+  width: 100%;
+  height: 200px; /* Locks the height */
+  object-fit: cover; /* Crops the image beautifully instead of squishing */
+  background-color: #000;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.card-body {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.card-price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  margin-top: auto; /* Pushes price to the bottom */
+}
+
+.card-btn {
+  width: 100%;
+  text-align: center;
+}
+
+/* Badge Fix */
+.quality-badge {
+  padding: 0.2rem 0.6rem; 
+  border-radius: 4px; 
+  font-size: 0.7rem; 
+  font-weight: bold; 
+  white-space: nowrap;
+  height: fit-content;
+}

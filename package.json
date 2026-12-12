@@ -1,0 +1,25 @@
+{
+  "name": "raj-betta-club",
+  "version": "1.0.0",
+  "description": "RAJ BETTA CLUB — Betta fish sales, food, and care products with verified enquiry workflow.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [
+    "betta",
+    "fish",
+    "ecommerce",
+    "enquiry"
+  ],
+  "author": "Raj Betta Club",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

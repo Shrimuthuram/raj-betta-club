@@ -1,0 +1,109 @@
+/* public/css/admin.css */
+
+/* ─── LOGIN PAGE ─── */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, var(--darker-bg) 0%, var(--dark-bg) 100%);
+}
+
+.login-box {
+  background-color: var(--card-bg);
+  padding: 3rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.login-box h1 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+.login-box p {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+}
+
+/* ─── DASHBOARD LAYOUT ─── */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: var(--darker-bg);
+  border-right: 1px solid var(--border-color);
+  padding: 2rem 0;
+}
+
+.sidebar h2 {
+  padding: 0 1.5rem;
+  margin-bottom: 2rem;
+  color: var(--primary);
+}
+
+.sidebar a {
+  display: block;
+  padding: 1rem 1.5rem;
+  color: var(--text-muted);
+  border-left: 3px solid transparent;
+}
+
+.sidebar a:hover, .sidebar a.active {
+  background-color: var(--card-bg);
+  color: var(--primary);
+  border-left-color: var(--primary);
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  background-color: var(--dark-bg);
+}
+
+/* ─── TABLES ─── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.data-table th, .data-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th {
+  background-color: #1a2235;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.data-table tr:hover {
+  background-color: #1a2235;
+}
+
+/* Status Badges */
+.badge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-new { background-color: #3498db; color: white; }
+.badge-contacted { background-color: #f39c12; color: white; }
+.badge-confirmed { background-color: #2ecc71; color: white; }

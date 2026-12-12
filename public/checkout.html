@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | RAJ BETTA CLUB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/enquiry.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">RAJ <span>BETTA</span> CLUB</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Betta Fish</a>
+      <a href="food.html">Food</a>
+      <a href="medicine.html">Medicine</a>
+      <a href="custom-order.html">Custom Order</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="checkout.html" class="btn btn-outline">Cart (<span id="cart-count">0</span>)</a>
+  </nav>
+
+  <div class="enquiry-container">
+    <div class="enquiry-header">
+      <h1>Review Your Order</h1>
+      <p>Fill out your details once, and we will process your entire cart.</p>
+    </div>
+
+    <!-- CART ITEMS LIST -->
+    <div id="cart-items-container" style="margin-bottom: 2rem;">
+      <!-- JavaScript will load items here -->
+    </div>
+
+    <!-- CUSTOMER DETAILS FORM -->
+    <form id="checkout-form">
+      <h3 style="margin-bottom: 1rem; color: var(--primary);">Delivery Details</h3>
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="customer_name" required>
+        </div>
+        <div class="form-group">
+          <label>WhatsApp Number *</label>
+          <input type="tel" id="phone" required>
+        </div>
+        <div class="form-group full-width">
+          <label>Email Address *</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group full-width">
+          <label>Full Delivery Address *</label>
+          <textarea id="address" rows="2" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>City *</label>
+          <input type="text" id="city" required>
+        </div>
+        <div class="form-group">
+          <label>State *</label>
+          <input type="text" id="state" required>
+        </div>
+        <div class="form-group full-width">
+          <label>Country *</label>
+          <select id="country" required>
+            <option value="India">India</option>
+          </select>
+        </div>
+        <div class="form-group full-width">
+          <label>Additional Message</label>
+          <textarea id="message" rows="2"></textarea>
+        </div>
+      </div>
+
+      <div style="margin-top: 1.5rem;">
+        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+          <input type="checkbox" id="consent" required>
+          <span>I consent to RAJ BETTA CLUB contacting me via WhatsApp to confirm this order.</span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem; font-size: 1.1rem;" id="submit-btn">
+        Submit Enquiry
+      </button>
+    </form>
+
+    <!-- SUCCESS SCREEN -->
+    <div id="success-screen" style="display: none; text-align: center; padding: 2rem 0;">
+      <div class="success-icon" style="color: #2ecc71; font-size: 3rem;">✓</div>
+      <h2>Order Submitted!</h2>
+      <p>Your Enquiry ID is: <strong id="display-enquiry-id"></strong></p>
+      <p style="margin-bottom: 1.5rem;">Click below to finalize on WhatsApp.</p>
+      <a href="#" id="whatsapp-link" class="btn-whatsapp-large" target="_blank">Message Us on WhatsApp</a>
+    </div>
+  </div>
+
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

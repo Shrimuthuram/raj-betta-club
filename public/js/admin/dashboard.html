@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | RAJ BETTA CLUB</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+  <div class="dashboard-container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h2>Admin Menu</h2>
+      <a href="#" class="active">📊 Enquiries</a>
+      <a href="#">🐟 Fish Inventory</a>
+      <a href="#">🍔 Food & Medicine</a>
+      <a href="#" id="logout-btn" style="color: var(--accent); margin-top: 2rem;">🚪 Logout</a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h1>Customer Enquiries</h1>
+        <span id="admin-status" style="color: var(--text-muted);">Checking auth...</span>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Phone</th>
+            <th>Product</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="enquiries-body">
+          <!-- Data will be loaded here -->
+          <tr><td colspan="6" style="text-align: center;">Loading data...</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+
+  <!-- We will create dashboard.js next -->
+  <script src="../js/admin/dashboard.js"></script>
+</body>
+</html>
